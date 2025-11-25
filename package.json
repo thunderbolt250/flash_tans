@@ -1,5 +1,5 @@
 {
-  "name": "flash-tans-ecommerce",
+  "name": "flash_tans_e-commerce_system",
   "version": "1.0.0",
   "description": "Simple e-commerce app for Flash Tans with MySQL",
   "main": "server.js",

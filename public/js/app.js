@@ -275,7 +275,7 @@ class FlashTansApp {
             if (notification.parentNode) {
                 notification.parentNode.removeChild(notification);
             }
-        }, 3000);
+        }, 8000);
     }
 }
 

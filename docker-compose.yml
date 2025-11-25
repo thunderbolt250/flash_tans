@@ -22,9 +22,9 @@ services:
       DB_PASSWORD: admin123
       DB_NAME: flash_tans_db
       DB_PORT: 3306
-      PORT: 3000
+      PORT: 8000
     ports:
-      - "3000:3000"
+      - "8000:8000"
 
 volumes:
   mysql_data:

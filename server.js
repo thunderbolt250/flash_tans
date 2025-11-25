@@ -10,7 +10,7 @@ const Customer = require('./models/customer');
 const Order = require('./models/order');
 
 const app = express();
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 8000;
 
 // Middleware
 app.use(bodyParser.json());
